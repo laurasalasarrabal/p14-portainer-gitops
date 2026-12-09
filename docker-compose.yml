@@ -3,4 +3,4 @@ services:
     image: nginx:1.29-alpine
     restart: unless-stopped
     ports:
-      - "127.0.0.1:8087:80
+      - "127.0.0.1:8087:80"
